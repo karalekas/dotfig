@@ -30,6 +30,7 @@ LINKS=(
   git/.gitconfig  .gitconfig
   vim/.vimrc      .vimrc
   ghostty/config.ghostty .config/ghostty/config.ghostty
+  macos/iterm/Dotfig.json 'Library/Application Support/iTerm2/DynamicProfiles/Dotfig.json'
   cmux/cmux.json  .config/cmux/cmux.json
   claude/themes/gruvbox-dark.json .claude/themes/gruvbox-dark.json
   emacs/.emacs    .emacs

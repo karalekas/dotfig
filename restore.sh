@@ -32,15 +32,17 @@ echo "Restoring from $BACKUP"
 
 echo "Removing links into $DOTFIG"
 SUBLIME="$HOME/Library/Application Support/Sublime Text/Packages/User/Preferences.sublime-settings"
-for link in "$HOME"/.*(N@) "$HOME"/{.config,.claude,.codex}/**/*(N@) "$SUBLIME"(N@); do
+ITERM_PROFILE="Library/Application Support/iTerm2/DynamicProfiles/Dotfig.json"
+for link in "$HOME"/.*(N@) "$HOME"/{.config,.claude,.codex}/**/*(N@) "$SUBLIME"(N@) "$HOME/$ITERM_PROFILE"(N@); do
   [[ "$(readlink "$link")" == $DOTFIG/* ]] && run rm "$link"
 done
 
 echo "Restoring moved files"
 # files from under ~/.config, ~/.claude, and ~/.codex are backed up at the
 # same path, not the whole dir, so move them back one by one (never the dir)
-for item in "$BACKUP"/.*(N) "$BACKUP"/*(N) "$BACKUP"/{.config,.claude,.codex}/**/*(N^/); do
+for item in "$BACKUP"/.*(N) "$BACKUP"/*(N) "$BACKUP"/{.config,.claude,.codex}/**/*(N^/) "$BACKUP/$ITERM_PROFILE"(N); do
   name="${item#$BACKUP/}"
+  [[ "$name" == Library && -f "$BACKUP/$ITERM_PROFILE" ]] && continue
   [[ "$name" == (links.txt|claude-statusline.json|claude-theme.json|codex-tui-*.txt|sublime-Preferences.sublime-settings|displaced|.config|.claude|.codex) ]] && continue
   [[ -e "$HOME/$name" || -L "$HOME/$name" ]] && displace "$HOME/$name"
   [[ "$name" == */* ]] && run mkdir -p "$HOME/${name:h}"

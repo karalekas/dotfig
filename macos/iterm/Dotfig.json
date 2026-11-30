@@ -1,0 +1,199 @@
+{
+  "Profiles": [
+    {
+      "Name": "Dotfig",
+      "Guid": "A6F86E63-15F5-474F-A932-5D0BA3730AC7",
+      "Normal Font": "Menlo-Regular 18",
+      "Non Ascii Font": "Menlo-Regular 18",
+      "Ansi 0 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.1568627506494522,
+        "Color Space": "sRGB",
+        "Green Component": 0.1568627506494522,
+        "Red Component": 0.1568627506494522
+      },
+      "Ansi 1 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.11372549086809158,
+        "Color Space": "sRGB",
+        "Green Component": 0.1411764770746231,
+        "Red Component": 0.800000011920929
+      },
+      "Ansi 10 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.14901961386203766,
+        "Color Space": "sRGB",
+        "Green Component": 0.7333333492279053,
+        "Red Component": 0.7215686440467834
+      },
+      "Ansi 11 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.18431372940540314,
+        "Color Space": "sRGB",
+        "Green Component": 0.7411764860153198,
+        "Red Component": 0.9803921580314636
+      },
+      "Ansi 12 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.5960784554481506,
+        "Color Space": "sRGB",
+        "Green Component": 0.6470588445663452,
+        "Red Component": 0.5137255191802979
+      },
+      "Ansi 13 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.6078431606292725,
+        "Color Space": "sRGB",
+        "Green Component": 0.5254902243614197,
+        "Red Component": 0.8274509906768799
+      },
+      "Ansi 14 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.48627451062202454,
+        "Color Space": "sRGB",
+        "Green Component": 0.7529411911964417,
+        "Red Component": 0.5568627715110779
+      },
+      "Ansi 15 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.6980392336845398,
+        "Color Space": "sRGB",
+        "Green Component": 0.8588235378265381,
+        "Red Component": 0.9215686321258545
+      },
+      "Ansi 2 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.10196078568696976,
+        "Color Space": "sRGB",
+        "Green Component": 0.5921568870544434,
+        "Red Component": 0.5960784554481506
+      },
+      "Ansi 3 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.12941177189350128,
+        "Color Space": "sRGB",
+        "Green Component": 0.6000000238418579,
+        "Red Component": 0.843137264251709
+      },
+      "Ansi 4 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.5333333611488342,
+        "Color Space": "sRGB",
+        "Green Component": 0.5215686559677124,
+        "Red Component": 0.2705882489681244
+      },
+      "Ansi 5 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.5254902243614197,
+        "Color Space": "sRGB",
+        "Green Component": 0.3843137323856354,
+        "Red Component": 0.6941176652908325
+      },
+      "Ansi 6 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.4156862795352936,
+        "Color Space": "sRGB",
+        "Green Component": 0.615686297416687,
+        "Red Component": 0.40784314274787903
+      },
+      "Ansi 7 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.5176470875740051,
+        "Color Space": "sRGB",
+        "Green Component": 0.6000000238418579,
+        "Red Component": 0.658823549747467
+      },
+      "Ansi 8 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.45490196347236633,
+        "Color Space": "sRGB",
+        "Green Component": 0.5137255191802979,
+        "Red Component": 0.572549045085907
+      },
+      "Ansi 9 Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.20392157137393951,
+        "Color Space": "sRGB",
+        "Green Component": 0.2862745225429535,
+        "Red Component": 0.9843137264251709
+      },
+      "Background Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.1568627506494522,
+        "Color Space": "sRGB",
+        "Green Component": 0.1568627506494522,
+        "Red Component": 0.1568627506494522
+      },
+      "Badge Color": {
+        "Alpha Component": 0.5,
+        "Blue Component": 0.054908305406570435,
+        "Color Space": "sRGB",
+        "Green Component": 0.3646928071975708,
+        "Red Component": 0.839212954044342
+      },
+      "Bold Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.6980392336845398,
+        "Color Space": "sRGB",
+        "Green Component": 0.8588235378265381,
+        "Red Component": 0.9215686321258545
+      },
+      "Cursor Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.6980392336845398,
+        "Color Space": "sRGB",
+        "Green Component": 0.8588235378265381,
+        "Red Component": 0.9215686321258545
+      },
+      "Cursor Guide Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.21176299452781677,
+        "Color Space": "sRGB",
+        "Green Component": 0.21960270404815674,
+        "Red Component": 0.23529493808746338
+      },
+      "Cursor Text Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.1568627506494522,
+        "Color Space": "sRGB",
+        "Green Component": 0.1568627506494522,
+        "Red Component": 0.1568627506494522
+      },
+      "Foreground Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.6980392336845398,
+        "Color Space": "sRGB",
+        "Green Component": 0.8588235378265381,
+        "Red Component": 0.9215686321258545
+      },
+      "Link Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.054908305406570435,
+        "Color Space": "sRGB",
+        "Green Component": 0.3646928071975708,
+        "Red Component": 0.839212954044342
+      },
+      "Selected Text Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.6980392336845398,
+        "Color Space": "sRGB",
+        "Green Component": 0.8588235378265381,
+        "Red Component": 0.9215686321258545
+      },
+      "Selection Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.3294117748737335,
+        "Color Space": "sRGB",
+        "Green Component": 0.3607843220233917,
+        "Red Component": 0.4000000059604645
+      },
+      "Tab Color": {
+        "Alpha Component": 1.0,
+        "Blue Component": 0.10588235408067703,
+        "Color Space": "sRGB",
+        "Green Component": 0.10588235408067703,
+        "Red Component": 0.10588235408067703
+      }
+    }
+  ]
+}

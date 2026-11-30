@@ -144,8 +144,9 @@ Then:
 
 - **Sign in to GitHub** with `gh auth login --web`, then `gh auth setup-git`
   so git uses the same login for private repos.
-- **Import the iTerm2 colors**: `open macos/iterm/Gruvbox\ Dark.itermcolors`,
-  then pick Gruvbox Dark in iTerm2 > Settings > Profiles > Colors.
+- **Select the iTerm2 profile**. In iTerm2 > Settings > Profiles, select
+  **Dotfig** and use **Other Actions > Set as Default**. The installer links
+  the profile, which sets Gruvbox Dark and Menlo 18 pt for new sessions.
 - **Open a new terminal**, restart any running Claude Code and Codex
   sessions, and in Codex run `/hooks` and trust the `cmux-usage.sh` entries
   (Codex skips hooks you haven't approved).
@@ -178,7 +179,7 @@ tool wasn't set up yet: it prints `skip:` for those. Both `install.sh` and
 | `claude/themes/gruvbox-dark.json` | `~/.claude/themes/` | Selected by `install.sh` (`theme` in `settings.json`) |
 | `codex/tui-key.awk` | `[tui]` keys in `~/.codex/config.toml` | Title, status line, and theme, set by `install.sh` |
 | `codex/cmux-usage.sh` | hooks in `~/.codex/hooks.json` | Added by `install.sh`, after cmux's own |
-| `macos/` | | Brewfile, key repeat, cmux's title bar, iTerm2 colors |
+| `macos/` | | Brewfile, key repeat, cmux's title bar, iTerm2 profile |
 | `lisp/` | | Quicklisp and SLIME setup |
 | `archive/` | | Earlier setup scripts (Makefiles, oh-my-zsh, pyenv, building SBCL and expokit from source, Linux packages, PyCharm), kept for reference and not installed |
 
