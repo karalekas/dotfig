@@ -102,15 +102,15 @@ the terminal:
 On a new Mac:
 
 ```sh
-# 1. git (with the Xcode command-line tools) and Homebrew (https://brew.sh)
+# 1. git (with the Xcode command-line tools), then this repo
 xcode-select --install
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-eval "$(/opt/homebrew/bin/brew shellenv)"   # brew on PATH in this shell; after
-                                            # install.sh, zsh/lib/path.zsh does it
-
-# 2. this repo
+# Wait for the Xcode command-line tools installation to finish.
 git clone https://github.com/karalekas/dotfig.git ~/code/dotfig
 cd ~/code/dotfig
+
+# 2. Homebrew (https://brew.sh), then load dotfig's PATH in this zsh session
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+source ./zsh/lib/path.zsh   # adds Homebrew and ~/.local/bin for Claude Code
 
 # 3. apps and command-line tools (macos/Brewfile): cmux, iTerm2, Codex,
 #    Emacs, Sublime Text, SBCL, tmux, uv, and more
@@ -153,10 +153,11 @@ Then:
 - **For Common Lisp**, set up Quicklisp and SLIME: `make -C lisp quicklisp`.
 
 `install.sh` symlinks the files below into your home folder, moving
-anything already there to `~/.dotfig-backup/<timestamp>/`. That includes a
-`~/.zprofile` that Homebrew's installer told you to edit: you don't need its
-`brew shellenv` line, since dotfig's zsh config puts Homebrew on PATH itself. It's safe to
-re-run, and re-running it is how to pick up anything it skipped because a
+anything already there to `~/.dotfig-backup/<timestamp>/`. During setup,
+sourcing `zsh/lib/path.zsh` puts Homebrew and Claude Code on PATH in the
+current shell. Once installed, dotfig's zsh startup files load it automatically.
+You can skip the PATH edits suggested by either installer. It's safe to
+re-run `install.sh` to pick up anything it skipped because a
 tool wasn't set up yet: it prints `skip:` for those. Both `install.sh` and
 `restore.sh` take `--dry-run`.
 
