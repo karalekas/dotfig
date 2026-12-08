@@ -1,5 +1,5 @@
 # Ghostty config; cmux reads it too. Gruvbox Dark ships with both apps and
-# matches macos/iterm/Gruvbox Dark.itermcolors.
+# matches the iTerm2 profile in macos/iterm/Dotfig.json.
 theme = Gruvbox Dark
 font-family = Menlo
 font-size = 18

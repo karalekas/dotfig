@@ -72,7 +72,7 @@ the terminal:
   MELPA, the Tomorrow Night theme, saved minibuffer history, and a
   full-screen window with a larger font. Its packages are in
   `emacs/.emacs.d`.
-- **Sublime Text**: DejaVu Sans Mono 14, and spaces instead of tabs.
+- **Sublime Text**: DejaVu Sans Mono 18, and spaces instead of tabs.
 
 ### Languages
 
